@@ -6,8 +6,7 @@
 
 [![Website](https://img.shields.io/badge/Website-reelcastindia.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reelcastindia.com)
 [![Email digest](https://img.shields.io/badge/Email_digest-Subscribe-2563eb?style=for-the-badge&logo=maildotru&logoColor=white)](https://reelcastindia.com/subscribe)
-[![Contact](https://img.shields.io/badge/Email-reelcast%40reelcastindia.com-ea580c?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reelcast@reelcastindia.com)
-[![Editor](https://img.shields.io/badge/Editor-editor%40reelcastindia.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:editor@reelcastindia.com)
+[![Email](https://img.shields.io/badge/Email-editor%40reelcastindia.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:editor@reelcastindia.com)
 
 </div>
 
