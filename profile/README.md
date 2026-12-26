@@ -7,6 +7,7 @@
 [![Website](https://img.shields.io/badge/Website-reelcastindia.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reelcastindia.com)
 [![Email digest](https://img.shields.io/badge/Email_digest-Subscribe-2563eb?style=for-the-badge&logo=maildotru&logoColor=white)](https://reelcastindia.com/subscribe)
 [![Contact](https://img.shields.io/badge/Email-reelcast%40reelcastindia.com-ea580c?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reelcast@reelcastindia.com)
+[![Editor](https://img.shields.io/badge/Editor-editor%40reelcastindia.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:editor@reelcastindia.com)
 
 </div>
 
@@ -47,4 +48,5 @@ Reelcast tracks what is playing in cinemas across Indian cities, what is arrivin
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/reelcastofficial)
 [![Threads](https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@reelcastofficial)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/reelcastindia.com)
+[![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white)](https://mastodon.social/@reelcast)
 [![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/ReelcastzOfficial)
